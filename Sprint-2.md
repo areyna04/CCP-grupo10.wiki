@@ -1,1 +1,25 @@
-Sprint 2 de Arquitectura dedicado al atributo de calidad Seguridad
+Back log Sprint 2 de Arquitectura 
+<html>
+<body>
+</head><body >
+
+Codigo | Nombre | Descripción | Responsable
+-- | -- | -- | --
+HUS01 |   | Como vendedor, cuando acceda a los planes de venta, dado que el sistema funciona normalmente, quiero que el sistema me autentique con mis  credenciales y presente unicamente los planes de venta de mis clientes, para evitar que tenga acceso a información de clientes de otros vendedores de la compañia. Esto debe suceder el 100% de las veces que se haga una consulta de plan de venta. | Mario
+HUS02 |   | Como vendedor, cuando edite un plan de venta, dado que el sistema funciona normalmente, quiero que se confime que este autorizado para realizar el cambio, para evitar que se realicen cambios no autorizados. Esto debe suceder el 100% de las veces que se edite un plan de venta | Wilson
+HUS03 |   | Como vendedor, cuando edite un plan de venta, dado que el sistema funcione normalmente, quiero que se guarde evidencia de que se realizo el cambio con dia, hora y usuario para evitar que se pueda repudiar el cambio. Esto debe suceder el 100% de las veces que se edite un plan de venta | Arturo
+HUS04 |   | Como vendedor, cuando acceda a los planes de venta, dado que el sistema funcine normalmente, quiero que el sistema evite que se tomen capturas de pantalla para evitar que se divulge información sensible. Esto debe suceder el 100% de las veces que se haga una consulta de plan de venta. | Leo
+HUS05 |   | Como transportador, cuando realice una entrega en un cliente y tome una evidencia fotografica y la almecene en el sistema, dado que el sistema funciona normalmente, quiero que el sistema me permita consultar la evidencia y me restrinja la edición o cambio de la imagen relacionada con la entrega, para evitar cualquier alteración de las evidencias. Esto debe suceder el 100% de las veces que realice el almacenamiento de las evidencias | Mario
+HUS06 |   | Como vendedor, cuando inicie sesión, dado que el sistema funcione correctamente, quiero que se me aplique una política de authorización que me permita acceder y editar unicamente a los planes de ventas asociados a mi cuenta. Esto debe suceder el 100% de las veces que inicie sesión. | Wilson
+HUS07 |   | Como transportista, cuando acceda a los planes de ruta, dado que el sistema funcine normalmente, quiero que el sistema confirme mi identidad identificando mis patrones de actividad, para evitar que un atacante pueda hacerse pasar por mi. Esto debe suceder el 100% de las veces que se haga una consulta de plan de venta | Arturo
+HUS08 |   | Como transportista, cuando edite un plan de ruta, dado que el sistema funcione normalmente, quiero que se confime que este autorizado para realizar el cambio, para evitar que se realicen cambios no autorizados. Esto debe suceder el 100% de las veces que se edite un plan de ruta | Leo
+HUS09 |   | Como vendedor, cuando edite un plan de ruta, dado que el sistema funcione normalmente, quiero que se guarde evidencia de que se realizo el cambio con dia, hora y usuario para evitar que se pueda repudiar el cambio. Esto debe suceder el 100% de las veces que se edite un plan de ruta | Mario
+HUS10 |   | Como vendedor, cuando acceda a los planes de ruta, dado que el sistema funcione normalmente, quiero que el sistema evite que se tomen capturas de pantalla para evitar que se divulge información sensible. Esto debe suceder el 100% de las veces que se haga una consulta de plan de ruta. | Wilson
+HUS11 |   | Como vendedor, cuando registre evidencia de entrega, dado que el sistema funcione normalmente, quiero que el sistema limite el numero de registros que pueda realizar, para evitar que el motor de registro de evidencia se sature generando denegación de servicio. Esto debe suceder el 100% de las veces que se haga un registro de evidencia. | Arturo
+HUS12 |   | Como vendedor, cuando inicie sesión, dado que el sistema funcione correctamente, quiero que se me aplique una política de authorización que me permita acceder y editar unicamente a los planes de rutas asociados a mi cuenta. Esto debe suceder el 100% de las veces que inicie sesión. | Leo
+HUS13 |   | Como componente de pagos y dado que el sistema opera normalmente quiero realizar transacciones seguras con las entidades financieras de manera cifrada para garantizar que  las transacciones y su informacion son autenticas, esto debe suceder en el 100% de las transacciones confirmadas con la entidad financiera. | Mario
+HUS14 |   | Como Componente Movil de app y dado que el sistema opera normalmente quiero realizar operaciones de consultas y comandos  seguras con las aplicacion central Backend de manera cifrada para garantizar    informacion intercambiada es confiable y autentica, esto debe suceder en el 100% de las transmisiones de consultas , comandos y respuestas realizadas con la app Backend. | Mario
+
+</body></html></div><!--EndFragment-->
+</body>
+</html>
