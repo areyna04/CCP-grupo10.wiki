@@ -1,0 +1,1 @@
+Sprint 2 de Arquitectura dedicado al atributo de calidad Seguridad
