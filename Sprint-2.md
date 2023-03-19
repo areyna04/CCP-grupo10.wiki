@@ -4,8 +4,14 @@
 
 [Video_Evidencia_Experimento2](https://uniandes-my.sharepoint.com/:v:/g/personal/mr_gomezc1_uniandes_edu_co/EQjlL5yGPaFBhL65LkXMFMkBAIQwnSk1bfPjgsJbklfg4g?e=WioSY8)
 
+### Hipotesis- Historias Asociadas 
+
+![image](https://user-images.githubusercontent.com/111325464/226152324-09466228-57aa-4d74-8933-87929ddf305a.png)
+
+
 ### Back log de Arquitectura  Sprint 2 
 
+---
 <html>
 <body>
 </head><body >
