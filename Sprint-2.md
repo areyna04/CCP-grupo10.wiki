@@ -6,7 +6,7 @@
 
 ### Hipotesis- Historias Asociadas 
 
-![image](https://user-images.githubusercontent.com/111325464/226152324-09466228-57aa-4d74-8933-87929ddf305a.png)
+![image](https://user-images.githubusercontent.com/111325464/226152375-5e9a5004-86ab-42ce-976f-b4cdc6a78f13.png)
 
 
 ### Back log de Arquitectura  Sprint 2 
